@@ -1,0 +1,280 @@
+{
+  "source": "Liquipedia Mobile Legends wiki (CC-BY-SA 3.0), MediaWiki ?action=raw, section Participants",
+  "pages": [
+    "M6_World_Championship",
+    "M7_World_Championship"
+  ],
+  "retrieved_at": "2026-11-24",
+  "records": [
+    {
+      "tournament": "M6 World Championship",
+      "team": "Team Liquid ID",
+      "flag": "id",
+      "qualifier": "[[MPL/Indonesia/Season 14"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "RRQ Hoshi",
+      "flag": "id",
+      "qualifier": "[[MPL/Indonesia/Season 14"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "Fnatic ONIC PH",
+      "flag": "ph",
+      "qualifier": "[[MPL/Philippines/Season 14"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "Aurora Gaming PH",
+      "flag": "ph",
+      "qualifier": "[[MPL/Philippines/Season 14"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "Selangor Red Giants",
+      "flag": "my",
+      "qualifier": "[[MPL/Malaysia/Season 14"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "Team Vamos",
+      "flag": "my",
+      "qualifier": "[[MPL/Malaysia/Season 14"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "NIP Flash",
+      "flag": "sg",
+      "qualifier": "[[MPL/Singapore/Season 8"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "CFU Gaming",
+      "flag": "kh",
+      "qualifier": "[[MPL/Cambodia/Season 7"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "BloodThirstyKings",
+      "flag": "north america",
+      "qualifier": "[[NACT/2024/Fall"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "Team Spirit",
+      "flag": "cis",
+      "qualifier": "[[MLBB_Continental_Championships/Season_4"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "S2G Esports",
+      "flag": "tr",
+      "qualifier": "[[MTC_Turkiye_Championship/Season_4"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "Maycam Evolve",
+      "flag": "ar",
+      "qualifier": "[[MPL/LATAM/Season_2"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "Twisted Minds",
+      "flag": "sa",
+      "qualifier": "[[MPL/MENA/Season_6"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "KeepBest Gaming",
+      "flag": "cn",
+      "qualifier": "[[/China"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "Falcon Esports",
+      "flag": "mm",
+      "qualifier": "[[/Myanmar"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "Legion Esports",
+      "flag": "vn",
+      "qualifier": "[[M_Challenge_Cup/Mekong/Season_4"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "Niightmare Esports",
+      "flag": "la",
+      "qualifier": "[[M_Challenge_Cup/Mekong/Season_4"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "Insilio",
+      "flag": "cis",
+      "qualifier": "[[MLBB Continental Championships/Season 4"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "ULFHEDNAR",
+      "flag": "tr",
+      "qualifier": "[[MTC_Turkiye_Championship/Season 4"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "RRQ Akira",
+      "flag": "br",
+      "qualifier": "[[MPL/LATAM/Season 2"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "Geekay Esports",
+      "flag": "mena",
+      "qualifier": "[[MPL/MENA/Season_6"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "DianFengYaoGuai",
+      "flag": "cn",
+      "qualifier": "[[/China"
+    },
+    {
+      "tournament": "M6 World Championship",
+      "team": "The MongolZ",
+      "flag": "mn",
+      "qualifier": "[[ESN/National_Championship/2024"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "ONIC",
+      "flag": null,
+      "qualifier": "method=qual|page=MPL/Indonesia/Season_16|placement=1"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "Alter Ego",
+      "flag": null,
+      "qualifier": "method=qual|page=MPL/Indonesia/Season 16|placement=2"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "Team Liquid PH",
+      "flag": null,
+      "qualifier": "method=qual|page=MPL/Philippines/Season 16|text=MPL Philippines Season 16|placement=1"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "Aurora Gaming PH",
+      "flag": null,
+      "qualifier": "method=qual|page=MPL/Philippines/Season 16|text=MPL Philippines Season 16|placement=2"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "Selangor Red Giants",
+      "flag": null,
+      "qualifier": "method=qual|page=MPL/Malaysia/Season 16|text=MPL Malaysia Season 16|placement=1"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "CG Esports",
+      "flag": null,
+      "qualifier": "method=qual|page=MPL/Malaysia/Season 16|text=MPL Malaysia Season 16|placement=2"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "Evil",
+      "flag": null,
+      "qualifier": "method=qual|page=MPL/Singapore/Season 10|text=MPL Singapore Season 10"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "CFU Gaming",
+      "flag": null,
+      "qualifier": "method=qual|page=MPL/Cambodia/Season 9|text=MPL Cambodia Season 9"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "Team Falcons",
+      "flag": null,
+      "qualifier": "method=qual|page=MPL/MENA/Season 8|text=MPL MENA Season 8|placement=1"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "Yangon Galacticos",
+      "flag": null,
+      "qualifier": "method=qual|page=MLBB Super League/Season 2|text=MSL Myanmar Season 2"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "Team Spirit",
+      "flag": null,
+      "qualifier": "method=qual|page=MLBB Continental Championships/Season 6|text=MCC Season 6|placement=1"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "Aurora Gaming",
+      "flag": null,
+      "qualifier": "method=qual|page=MTC Turkiye Championship/Season 6|placement=1"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "Black Sentence Esports",
+      "flag": null,
+      "qualifier": "method=qual|page=MPL/LATAM/Season 4"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "DFYG",
+      "flag": null,
+      "qualifier": "method=qual|page=MLBB China Masters/2025|text=MCS 2025 Season 1|placement=1"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "RLG SE",
+      "flag": null,
+      "qualifier": "method=qual|page=Vietnam MLBB Championship/2025/Winter"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "Axe",
+      "flag": null,
+      "qualifier": "method=qual|page=MPL/MENA/Season 8|text=MPL MENA Season 8|placement=2"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "Boostgate Esports",
+      "flag": null,
+      "qualifier": "method=qual|page=MTC Turkiye Championship/Season 6|placement=2"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "Virtus.pro",
+      "flag": null,
+      "qualifier": "method=qual|page=MLBB Continental Championships/Season 6|text=MCC Season 6|placement=2"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "Leon Esports",
+      "flag": null,
+      "qualifier": "method=qual|page=M Challenge Cup/Mekong/Season 6"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "GZG",
+      "flag": null,
+      "qualifier": "method=qual|page=MLBB China Masters/2025|text=MCS 2025 Season 1|placement=2"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "Team Zone",
+      "flag": null,
+      "qualifier": "method=qual|page=ESN/National Championship/2025|text=ENC 2025"
+    },
+    {
+      "tournament": "M7 World Championship",
+      "team": "ZETA DIVISION",
+      "flag": null,
+      "qualifier": "method=qual|page=M7 World Championship/Japan|text=Japan Qualifier"
+    }
+  ]
+}
