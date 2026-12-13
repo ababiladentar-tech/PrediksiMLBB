@@ -1,0 +1,15 @@
+series_id,tanggal,tim_1,tim_2,skor,P(tim_1 menang game),P(tim_1 menang series),prediksi,aktual,benar
+M7-KnockoutStage-B01,2026-01-18,Alter Ego,ONIC (ID),2-0,0.501,0.502,Alter Ego,Alter Ego,1
+M7-KnockoutStage-B02,2026-01-18,Team Liquid PH,Aurora Gaming PH,1-2,0.483,0.475,Aurora Gaming PH,Aurora Gaming PH,1
+M7-KnockoutStage-B03,2026-01-18,Selangor Red Giants,Team Spirit,2-0,0.468,0.453,Team Spirit,Selangor Red Giants,0
+M7-KnockoutStage-B04,2026-01-18,Aurora Gaming (TR),Yangon Galacticos,2-0,0.528,0.543,Aurora Gaming (TR),Aurora Gaming (TR),1
+M7-KnockoutStage-B05,2026-01-21,Alter Ego,Aurora Gaming PH,1-3,0.506,0.511,Alter Ego,Aurora Gaming PH,0
+M7-KnockoutStage-B06,2026-01-21,Selangor Red Giants,Aurora Gaming (TR),3-2,0.478,0.46,Aurora Gaming (TR),Selangor Red Giants,0
+M7-KnockoutStage-B07,2026-01-22,Aurora Gaming PH,Selangor Red Giants,3-2,0.689,0.823,Aurora Gaming PH,Aurora Gaming PH,1
+M7-KnockoutStage-B08,2026-01-22,ONIC (ID),Team Liquid PH,1-3,0.539,0.574,ONIC (ID),Team Liquid PH,0
+M7-KnockoutStage-B09,2026-01-22,Team Spirit,Yangon Galacticos,3-0,0.494,0.488,Yangon Galacticos,Team Spirit,0
+M7-KnockoutStage-B10,2026-01-23,Aurora Gaming (TR),Team Liquid PH,1-3,0.314,0.182,Team Liquid PH,Team Liquid PH,1
+M7-KnockoutStage-B11,2026-01-23,Alter Ego,Team Spirit,3-1,0.695,0.83,Alter Ego,Alter Ego,1
+M7-KnockoutStage-B12,2026-01-24,Team Liquid PH,Alter Ego,2-3,0.507,0.514,Team Liquid PH,Alter Ego,0
+M7-KnockoutStage-B13,2026-01-24,Selangor Red Giants,Alter Ego,1-3,0.317,0.187,Alter Ego,Alter Ego,1
+M7-KnockoutStage-B14,2026-01-25,Aurora Gaming PH,Alter Ego,4-0,0.492,0.484,Alter Ego,Aurora Gaming PH,0
